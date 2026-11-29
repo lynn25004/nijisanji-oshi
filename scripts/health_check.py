@@ -56,6 +56,25 @@ def gh_get(path):
         return json.loads(r.read().decode("utf-8"))
 
 
+def line_send(text):
+    """彩虹社專用 LINE bot；沒設定回 False，讓呼叫端退回 Telegram"""
+    token = _clean(os.environ.get("NIJI_LINE_TOKEN", ""))
+    to = _clean(os.environ.get("NIJI_LINE_USER_ID", ""))
+    if not token or not to:
+        return False
+    try:
+        req = urllib.request.Request(
+            "https://api.line.me/v2/bot/message/push",
+            data=json.dumps({"to": to, "messages": [{"type": "text", "text": text[:4900]}]}).encode(),
+            headers={"Content-Type": "application/json", "Authorization": f"Bearer {token}"},
+        )
+        urllib.request.urlopen(req, timeout=15).read()
+        return True
+    except Exception as e:
+        print("LINE 失敗，改推 Telegram：", e)
+        return False
+
+
 def tg_send(text):
     # 不用 parse_mode：URL 含 underscore、版號含 + 等等容易讓 Markdown parser 噴 400
     payload = json.dumps({
@@ -153,7 +172,7 @@ def main():
     print(text)
 
     try:
-        tg_send(text)
+        line_send(text) or tg_send(text)
         print("\n✅ 已推 Telegram")
     except Exception as e:
         print(f"\n❌ Telegram 推送失敗：{e}", file=sys.stderr)
