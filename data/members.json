@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "members": [
     {
       "id": "mito-tsukino",
@@ -2208,7 +2208,9 @@
       "branch": "JP",
       "debutDate": "2026-11-26",
       "image": "https://images.microcms-assets.io/assets/5694fd90407444338a64d654e407cc0e/f2b5ca31d5c04550bc75d3f3cb49c979/liver-face_Lueur_Facteur.png",
-      "active": true
+      "active": true,
+      "color": "",
+      "channelUrl": ""
     },
     {
       "id": "robuste-facteur",
@@ -2217,7 +2219,9 @@
       "branch": "JP",
       "debutDate": "2026-11-26",
       "image": "https://images.microcms-assets.io/assets/5694fd90407444338a64d654e407cc0e/bc9db43ac88843dd9d91d1fe987bae91/liver-face_Robuste_Facteur.png",
-      "active": true
+      "active": true,
+      "color": "",
+      "channelUrl": ""
     }
   ]
 }
