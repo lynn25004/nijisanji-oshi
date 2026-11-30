@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T15:54:45+00:00",
+  "lastUpdated": "2026-11-30T16:49:42+00:00",
   "social": {
     "mito-tsukino": {
       "youtube": "https://www.youtube.com/channel/UCD-miitqNY3nyukJ4Fnf4_A",
@@ -988,12 +988,22 @@
     },
     "taiga-kaminaga": {
       "youtube": "https://www.youtube.com/channel/UCxTIuegV_Vqx11ctdeezPRQ",
-      "twitter": "https://x.com/Taiga_Kaminaga",
+      "twitter": "https://x.com/taiga_kaminaga",
       "twitch": null
     },
     "ryuichiro-yamada": {
       "youtube": "https://www.youtube.com/channel/UCzHiiP2r1zyTr8A1-6HtQtw",
       "twitter": "https://x.com/Ryuichiro_YMD",
+      "twitch": null
+    },
+    "lueur-facteur": {
+      "youtube": "https://www.youtube.com/channel/UCOlST3jJKEG3RIf_MYha58Q",
+      "twitter": "https://x.com/Lueur_Facteur",
+      "twitch": null
+    },
+    "robuste-facteur": {
+      "youtube": "https://www.youtube.com/channel/UCOlST3jJKEG3RIf_MYha58Q",
+      "twitter": "https://x.com/Lueur_Facteur",
       "twitch": null
     },
     "meme-mashiro": {
