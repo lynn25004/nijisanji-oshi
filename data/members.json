@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "members": [
     {
       "id": "mito-tsukino",
@@ -2202,23 +2202,23 @@
       "channelUrl": ""
     },
     {
-      "id": "robuste-facteur",
-      "name": "ロビュスト・ファクトゥール",
-      "nameEn": "Robuste Facteur",
-      "branch": "JP",
-      "debutDate": "2026-11-26",
-      "image": "https://images.microcms-assets.io/assets/5694fd90407444338a64d654e407cc0e/bc9db43ac88843dd9d91d1fe987bae91/liver-face_Robuste_Facteur.png",
-      "active": true,
-      "color": "",
-      "channelUrl": ""
-    },
-    {
       "id": "lueur-facteur",
       "name": "リュール・ファクトゥール",
       "nameEn": "Lueur Facteur",
       "branch": "JP",
       "debutDate": "2026-11-26",
       "image": "https://images.microcms-assets.io/assets/5694fd90407444338a64d654e407cc0e/f2b5ca31d5c04550bc75d3f3cb49c979/liver-face_Lueur_Facteur.png",
+      "active": true,
+      "color": "",
+      "channelUrl": ""
+    },
+    {
+      "id": "robuste-facteur",
+      "name": "ロビュスト・ファクトゥール",
+      "nameEn": "Robuste Facteur",
+      "branch": "JP",
+      "debutDate": "2026-11-26",
+      "image": "https://images.microcms-assets.io/assets/5694fd90407444338a64d654e407cc0e/bc9db43ac88843dd9d91d1fe987bae91/liver-face_Robuste_Facteur.png",
       "active": true,
       "color": "",
       "channelUrl": ""
