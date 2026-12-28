@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T12:53:53+00:00",
+  "lastUpdated": "2026-12-28T14:05:45+00:00",
   "social": {
     "mito-tsukino": {
       "youtube": "https://www.youtube.com/channel/UCD-miitqNY3nyukJ4Fnf4_A",
@@ -79,7 +79,7 @@
     "kanae": {
       "youtube": "https://www.youtube.com/channel/UCspv01oxUFf_MTSipURRhkA",
       "twitter": "https://x.com/Kanae_2434",
-      "twitch": null
+      "twitch": "https://twitch.tv/kanae_2434"
     },
     "youko-akabane": {
       "youtube": "https://www.youtube.com/channel/UCBi8YaVyZpiKWN3_Z0dCTfQ",
@@ -793,7 +793,7 @@
     },
     "yusei-kitami": {
       "youtube": "https://www.youtube.com/channel/UCcx3crxPFi006DUhb_YU-tw",
-      "twitter": null,
+      "twitter": "https://x.com/Kitami_Coolguy",
       "twitch": null
     },
     "klara-charmwood": {
@@ -996,12 +996,12 @@
       "twitter": "https://x.com/Ryuichiro_YMD",
       "twitch": null
     },
-    "robuste-facteur": {
+    "lueur-facteur": {
       "youtube": "https://www.youtube.com/channel/UCOlST3jJKEG3RIf_MYha58Q",
       "twitter": "https://x.com/Lueur_Facteur",
       "twitch": null
     },
-    "lueur-facteur": {
+    "robuste-facteur": {
       "youtube": "https://www.youtube.com/channel/UCOlST3jJKEG3RIf_MYha58Q",
       "twitter": "https://x.com/Lueur_Facteur",
       "twitch": null
